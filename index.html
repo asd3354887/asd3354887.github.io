@@ -4,15 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#2563eb">
-<meta name="description" content="自用考照入口：以舊題回流／通過機率排序；刷題為主。">
-<title>考照刷題入口（自用・過關優先）</title>
+<meta name="description" content="考照刷題總入口：點科別進入同一套刷題站；頂欄可回本頁。">
+<title>考照刷題・總入口</title>
 <style>
 :root{--bg:#f4f5f7;--card:#fff;--fg:#1d1d1f;--mut:#6b7280;--pri:#2563eb;--ok:#16a34a;--warn:#d97706;--bad:#dc2626;--bd:#d1d5db;--th:#eef2f7}
 @media(prefers-color-scheme:dark){:root{--bg:#111827;--card:#1f2937;--fg:#f3f4f6;--mut:#9ca3af;--pri:#60a5fa;--bd:#374151;--th:#273244}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
-main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
-h1{font-size:24px;margin:0 0 8px}h2{font-size:17px;margin:0 0 8px}
+header{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--bd);z-index:5;padding:10px 16px}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;max-width:720px;margin:0 auto}
+header h1{font-size:18px;margin:0}
+.badge{font-size:13px;color:var(--mut);border:1px solid var(--bd);border-radius:999px;padding:3px 10px}
+main{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+h2{font-size:17px;margin:0 0 8px}
 .mut{color:var(--mut);font-size:14px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin:12px 0}
 a.btn{display:block;text-decoration:none;color:inherit;border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin:8px 0;background:var(--card)}
@@ -30,13 +34,18 @@ ul{padding-left:1.2em;margin:8px 0}
 </style>
 </head>
 <body>
+<header>
+  <div class="hrow">
+    <h1>考照刷題・總入口</h1>
+    <span class="badge">同一套站・頂欄可回這裡</span>
+  </div>
+</header>
 <main>
-<h1>考照刷題入口（自用・過關優先）</h1>
-<p class="mut">主軸＝<strong>舊題回流能不能撐起及格</strong>。筆記／介面都是配角；先攻「刷完題庫、通過機率比較像理財」的科。</p>
+<p class="mut">從這裡點科別＝進各科刷題站（每日／練習／模擬…）。各科左上「← 考照入口」可回來換科。正式站只有 GitHub Pages，本機檔只是建置用。</p>
 
 <div class="card">
   <h2>先看這張表再選科</h2>
-  <p class="mut">「刷一次通過」＝題庫刷過、舊題約對 88%、新題亂猜 25% 的歷屆回測（見 pass_once）。NEW＝仿真估的卷面沒看過比例（愈低愈像理財）。</p>
+  <p class="mut">「刷一次通過」＝題庫刷過、舊題約對 88%、新題亂猜 25% 的歷屆回測。NEW＝仿真估的卷面沒看過比例（愈低愈像理財）。</p>
   <table>
     <tr><th>優先</th><th>證照</th><th>近 3 屆刷一次通過*</th><th>卷面 NEW（約）</th><th>怎麼打</th></tr>
     <tr>
@@ -62,11 +71,6 @@ ul{padding-left:1.2em;margin:8px 0}
     </tr>
   </table>
   <p class="mut">*亂猜新題 25% 的假設；「略懂」＝新題 40%。不是保證分數。</p>
-  <ul>
-    <li><b>A 組</b>：目標＝用法跟理財一樣，刷完就有機會過。</li>
-    <li><b>B 組</b>：題庫打底＋仿真；不要指望「只刷一次」。</li>
-    <li><b>C 組</b>：接受新題多；時間有限就先別把希望押在「跟理財一樣刷過」。</li>
-  </ul>
 </div>
 
 <div class="card">
@@ -143,14 +147,19 @@ ul{padding-left:1.2em;margin:8px 0}
     <div class="mut">保發中心；有參考試題；可抵免第二節</div>
     <div class="links"><a href="https://asd3354887.github.io/invins-guide/">導讀</a><a href="https://asd3354887.github.io/market-quiz/">共同科</a></div>
   </a>
+  <a class="btn" href="https://asd3354887.github.io/market-quiz/">
+    <b>金融市場常識與職業道德</b>
+    <div class="mut">產壽險共同科・116 版題庫</div>
+    <div class="links"><a href="https://asd3354887.github.io/market-quiz/">題庫</a></div>
+  </a>
 </div>
 
 <div class="card mut">
-  過關主指標＝該科「仿真模擬考」分數，不是筆記讀完。試用／付費未接本入口。數據來源：各站 sim 組成＋<code>pass_once</code> 回測。
+  過關主指標＝該科「仿真模擬考」分數，不是筆記讀完。各科站介面同一套（每日／練習／模擬／錯題／紀錄）；差在題庫內容。
 </div>
 </main>
 <script>
-const PAGE_VER = '1796228791';
+const PAGE_VER = '1796229900';
 function checkUpdate() {
   if (document.getElementById('newver')) return;
   const u = location.pathname.split('/').pop() || 'index.html';
